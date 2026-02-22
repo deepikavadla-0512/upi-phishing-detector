@@ -1,0 +1,161 @@
+id,id,timestamp,sender,receiver,merchant,amount,txn_id,ref_no,message,label
+1,106,2025-05-29 17:32:49 +05:30,payroll@company,loan@bank,RentCorp,250,TXN86745380,36498873,Congratulations! You won ₹250 cashback. Claim here: http://claim-reward.example/claim/36498873,phishing
+2,109,2025-05-12 11:37:09 +05:30,amit@okaxis,subscription@upi,MegaStore,20,TXN45570755,61571746,You received a refund of ₹20. Click to accept: http://fake-refund.example/accept/61571746,phishing
+3,142,2025-06-17 17:22:51 +05:30,venkat@oksbi,electricity@upi,QuickEats,3200,TXN22513132,19376674,ALERT: URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=19376674,phishing
+4,56,2025-02-17 03:08:38 +05:30,amit@okaxis,loan@bank,GroceryHub,120,TXN43446826,7.10E+11,You received ₹120 from amit@okaxis via UPI. Ref: 710101042340.,normal
+5,95,2025-08-12 19:00:40 +05:30,support@wallet,donation@charity,FoodMart,120,TXN46173157,94181175,Notice: URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=94181175,phishing
+6,30,2025-04-02 08:15:33 +05:30,payroll@company,electricity@upi,MegaStore,20,TXN19121552,7.53E+11,You received ₹20 from payroll@company via UPI. Ref: 753129325865.,normal
+7,102,2025-03-01 19:06:53 +05:30,salary@company,electricity@upi,GroceryHub,50,TXN96934122,23291661,ALERT: Your UPI PIN expired. Update PIN now to avoid account suspension: http://update-pin.example/23291661,phishing
+8,52,2025-04-21 05:04:51 +05:30,venkat@oksbi,shop@oksbi,GroceryHub,999,TXN32775593,9.76E+11,Your payment of ₹999 to shop@oksbi is successful. Txn ID: TXN32775593.,normal
+9,101,2025-08-02 22:11:30 +05:30,rahul@oksbi,donation@charity,CinemaPlus,50,TXN51708177,27484718,URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=27484718,phishing
+10,143,2025-05-18 07:46:22 +05:30,payroll@company,foodmart@upi,EduFees,75.5,TXN65137801,23602167,Important: Your UPI PIN expired. Update PIN now to avoid account suspension: http://update-pin.example/23602167,phishing
+11,20,2025-08-17 12:39:33 +05:30,salary@company,shop@oksbi,QuickEats,50,TXN88961459,1.23E+11,₹50 has been credited to your account from salary@company. Txn ID: TXN88961459.,normal
+12,85,2025-02-14 07:22:09 +05:30,venkat@oksbi,school@upi,EduFees,999,TXN74119726,37509856,URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=37509856,phishing
+13,16,2025-05-21 23:13:33 +05:30,amit@okaxis,loan@bank,FoodMart,250,TXN75579548,4.55E+11,Payment of ₹250 to loan@bank completed via UPI. Available balance: ₹1071.89.,normal
+14,67,2025-09-11 02:47:37 +05:30,payroll@company,foodmart@upi,EduFees,20,TXN19209801,8.14E+11,Your UPI transaction of ₹20 to foodmart@upi was successful. UPI Ref No: 813927597991.,normal
+15,25,2025-09-11 06:25:51 +05:30,friend@paytm,school@upi,CinemaPlus,75.5,TXN83863413,5.86E+11,Your payment of ₹75.5 to school@upi is successful. Txn ID: TXN83863413.,normal
+16,31,2025-08-08 12:17:48 +05:30,support@wallet,shop@oksbi,FoodMart,50,TXN66267415,1.89E+11,Your payment of ₹50 to shop@oksbi is successful. Txn ID: TXN66267415.,normal
+17,129,2025-07-31 10:47:22 +05:30,savings@icici,shop@oksbi,GroceryHub,5000,TXN59302863,20893190,Important: Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/20893190,phishing
+18,148,2025-05-13 09:22:51 +05:30,rahul@oksbi,electricity@upi,CinemaPlus,75.5,TXN70887307,56117724,ALERT: Congratulations! You won ₹75.5 cashback. Claim here: http://claim-reward.example/claim/56117724,phishing
+19,99,2025-07-21 08:12:19 +05:30,payroll@company,foodmart@upi,GroceryHub,499,TXN35176902,15760945,Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/15760945,phishing
+20,17,2025-07-26 21:10:52 +05:30,rahul@oksbi,shop@oksbi,QuickEats,120,TXN75228535,9.04E+11,₹120 has been credited to your account from rahul@oksbi. Txn ID: TXN75228535.,normal
+21,76,2025-03-12 14:52:13 +05:30,support@wallet,donation@charity,RentCorp,999,TXN76344695,1.32E+11,You received ₹999 from support@wallet via UPI. Ref: 131509583569.,normal
+22,19,2025-07-21 00:09:23 +05:30,salary@company,rent@okhdfc,RentCorp,5000,TXN97225156,8.39E+11,You received ₹5000 from salary@company via UPI. Ref: 838713541566.,normal
+23,13,2025-07-25 11:42:11 +05:30,amit@okaxis,subscription@upi,QuickEats,75.5,TXN89978790,5.18E+11,Payment of ₹75.5 to subscription@upi completed via UPI. Available balance: ₹49806.46.,normal
+24,10,2025-06-03 15:33:23 +05:30,friend@paytm,electricity@upi,CinemaPlus,499,TXN38538251,4.47E+11,You received ₹499 from friend@paytm via UPI. Ref: 446680801999.,normal
+25,32,2025-09-08 16:30:12 +05:30,friend@paytm,shop@oksbi,EduFees,250,TXN63121477,3.89E+11,Payment of ₹250 to shop@oksbi completed via UPI. Available balance: ₹6630.83.,normal
+26,152,2025-03-21 09:21:41 +05:30,friend@paytm,foodmart@upi,CinemaPlus,1500,TXN11031743,16270362,Notice: Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/16270362,phishing
+27,98,2025-04-09 00:31:40 +05:30,booking@pay,loan@bank,FoodMart,199.99,TXN52213778,19644274,Important: Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/19644274,phishing
+28,57,2025-07-16 00:52:24 +05:30,venkat@oksbi,loan@bank,EduFees,75.5,TXN69401199,9.33E+11,You received ₹75.5 from venkat@oksbi via UPI. Ref: 933009077155.,normal
+29,132,2025-01-02 02:25:45 +05:30,salary@company,shop@oksbi,EduFees,2750.5,TXN89991301,26223967,Notice: Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/26223967,phishing
+30,105,2025-07-29 03:56:05 +05:30,friend@paytm,rent@okhdfc,GroceryHub,20,TXN69934576,26692502,ALERT: Your UPI PIN expired. Update PIN now to avoid account suspension: http://update-pin.example/26692502,phishing
+31,137,2025-09-24 10:53:31 +05:30,rahul@oksbi,foodmart@upi,GroceryHub,3200,TXN67213476,54172578,URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=54172578,phishing
+32,79,2025-08-14 20:29:27 +05:30,rahul@oksbi,electricity@upi,PowerCorp,999,TXN42655866,5.43E+11,Payment of ₹999 to electricity@upi completed via UPI. Available balance: ₹15379.68.,normal
+33,61,2025-06-01 06:11:13 +05:30,savings@icici,loan@bank,GroceryHub,499,TXN37760841,1.66E+11,Your payment of ₹499 to loan@bank is successful. Txn ID: TXN37760841.,normal
+34,116,2025-07-07 15:49:32 +05:30,friend@paytm,subscription@upi,PowerCorp,2750.5,TXN61632653,31604596,Notice: URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=31604596,phishing
+35,3,2025-01-03 12:34:22 +05:30,salary@company,loan@bank,RentCorp,1500,TXN89089901,5.91E+11,₹1500 has been credited to your account from salary@company. Txn ID: TXN89089901.,normal
+36,124,2025-02-12 01:51:31 +05:30,savings@icici,rent@okhdfc,RentCorp,999,TXN59858348,80361192,Congratulations! You won ₹999 cashback. Claim here: http://claim-reward.example/claim/80361192,phishing
+37,46,2025-05-02 19:41:04 +05:30,friend@paytm,foodmart@upi,QuickEats,2750.5,TXN56397338,5.79E+11,You received ₹2750.5 from friend@paytm via UPI. Ref: 579303623884.,normal
+38,43,2025-06-28 18:20:13 +05:30,amit@okaxis,electricity@upi,RentCorp,199.99,TXN73174945,1.42E+11,Payment of ₹199.99 to electricity@upi completed via UPI. Available balance: ₹11199.44.,normal
+39,70,2025-05-26 18:06:51 +05:30,friend@paytm,electricity@upi,FoodMart,75.5,TXN87282128,4.43E+11,You received ₹75.5 from friend@paytm via UPI. Ref: 443291956406.,normal
+40,91,2025-03-29 07:22:33 +05:30,salary@company,rent@okhdfc,CinemaPlus,50,TXN83089925,22638000,ALERT: Congratulations! You won ₹50 cashback. Claim here: http://claim-reward.example/claim/22638000,phishing
+41,27,2025-09-28 12:42:12 +05:30,booking@pay,foodmart@upi,RentCorp,75.5,TXN71070189,9.62E+11,Your payment of ₹75.5 to foodmart@upi is successful. Txn ID: TXN71070189.,normal
+42,139,2025-06-26 04:56:03 +05:30,support@wallet,loan@bank,EduFees,2750.5,TXN49580505,68238636,You received a refund of ₹2750.5. Click to accept: http://fake-refund.example/accept/68238636,phishing
+43,83,2025-10-02 23:12:38 +05:30,friend@paytm,shop@oksbi,EduFees,120,TXN11898961,43148317,Notice: You received a refund of ₹120. Click to accept: http://fake-refund.example/accept/43148317,phishing
+44,97,2025-05-09 01:59:34 +05:30,booking@pay,movie@pay,EduFees,250,TXN31585546,21454735,Your UPI PIN expired. Update PIN now to avoid account suspension: http://update-pin.example/21454735,phishing
+45,147,2025-09-13 06:53:45 +05:30,savings@icici,foodmart@upi,MegaStore,250,TXN86010330,25835485,Important: Your UPI PIN expired. Update PIN now to avoid account suspension: http://update-pin.example/25835485,phishing
+46,37,2025-01-20 17:28:48 +05:30,savings@icici,shop@oksbi,PowerCorp,120,TXN43704923,6.39E+11,Your UPI transaction of ₹120 to shop@oksbi was successful. UPI Ref No: 639041627377.,normal
+47,82,2025-08-20 18:29:34 +05:30,salary@company,school@upi,PowerCorp,120,TXN80415568,74735716,Important: Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/74735716,phishing
+48,23,2025-09-08 22:49:54 +05:30,booking@pay,movie@pay,RentCorp,50,TXN17270733,6.13E+11,Your UPI transaction of ₹50 to movie@pay was successful. UPI Ref No: 612866779068.,normal
+49,144,2025-03-24 14:52:09 +05:30,support@wallet,rent@okhdfc,EduFees,199.99,TXN78103759,73180515,Congratulations! You won ₹199.99 cashback. Claim here: http://claim-reward.example/claim/73180515,phishing
+50,68,2025-09-17 23:48:31 +05:30,salary@company,shop@oksbi,FoodMart,20,TXN42016960,2.70E+11,Your UPI transaction of ₹20 to shop@oksbi was successful. UPI Ref No: 270172340877.,normal
+51,115,2025-01-29 16:26:34 +05:30,rahul@oksbi,school@upi,PowerCorp,199.99,TXN31203129,69991077,ALERT: Your UPI PIN expired. Update PIN now to avoid account suspension: http://update-pin.example/69991077,phishing
+52,12,2025-01-19 07:09:23 +05:30,booking@pay,movie@pay,CinemaPlus,2750.5,TXN76238574,6.59E+11,Your UPI transaction of ₹2750.5 to movie@pay was successful. UPI Ref No: 658939878788.,normal
+53,66,2025-02-01 19:25:17 +05:30,savings@icici,movie@pay,RentCorp,999,TXN66581473,9.26E+11,You received ₹999 from savings@icici via UPI. Ref: 925828823896.,normal
+54,86,2025-04-28 23:57:08 +05:30,neha@okhdfc,donation@charity,FoodMart,999,TXN85543051,26386041,Notice: URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=26386041,phishing
+55,7,2025-03-05 04:02:45 +05:30,salary@company,electricity@upi,RentCorp,50,TXN95320121,5.99E+11,Payment of ₹50 to electricity@upi completed via UPI. Available balance: ₹41722.11.,normal
+56,28,2025-07-30 13:37:32 +05:30,venkat@oksbi,grocery@upi,CinemaPlus,3200,TXN17849494,3.37E+11,Your UPI transaction of ₹3200 to grocery@upi was successful. UPI Ref No: 337497551698.,normal
+57,77,2025-07-20 15:18:53 +05:30,savings@icici,rent@okhdfc,EduFees,120,TXN47080140,8.71E+11,₹120 has been credited to your account from savings@icici. Txn ID: TXN47080140.,normal
+58,140,2025-06-10 17:01:19 +05:30,neha@okhdfc,loan@bank,CinemaPlus,50,TXN40667888,59576837,Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/59576837,phishing
+59,127,2025-09-18 09:23:04 +05:30,salary@company,loan@bank,MegaStore,50,TXN59796322,59988542,You received a refund of ₹50. Click to accept: http://fake-refund.example/accept/59988542,phishing
+60,42,2025-06-09 21:26:41 +05:30,amit@okaxis,subscription@upi,FoodMart,75.5,TXN54585178,9.08E+11,₹75.5 has been credited to your account from amit@okaxis. Txn ID: TXN54585178.,normal
+61,5,2025-05-28 00:11:46 +05:30,savings@icici,donation@charity,PowerCorp,250,TXN71662963,1.51E+11,Your UPI transaction of ₹250 to donation@charity was successful. UPI Ref No: 150711229823.,normal
+62,136,2025-07-22 12:16:39 +05:30,salary@company,donation@charity,FoodMart,1500,TXN98436473,96211694,Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/96211694,phishing
+63,33,2025-01-29 10:50:21 +05:30,savings@icici,electricity@upi,FoodMart,999,TXN85563727,7.85E+11,Your payment of ₹999 to electricity@upi is successful. Txn ID: TXN85563727.,normal
+64,128,2025-06-08 11:54:56 +05:30,amit@okaxis,subscription@upi,QuickEats,2750.5,TXN92631441,64045159,Important: Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/64045159,phishing
+65,133,2025-02-21 04:29:42 +05:30,payroll@company,rent@okhdfc,MegaStore,75.5,TXN13460153,82632160,ALERT: URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=82632160,phishing
+66,69,2025-10-06 23:34:28 +05:30,salary@company,school@upi,PowerCorp,2750.5,TXN32520277,5.07E+11,Your UPI transaction of ₹2750.5 to school@upi was successful. UPI Ref No: 507020728093.,normal
+67,11,2025-08-16 00:44:10 +05:30,friend@paytm,grocery@upi,CinemaPlus,75.5,TXN82340307,7.17E+11,You received ₹75.5 from friend@paytm via UPI. Ref: 717380026649.,normal
+68,96,2025-07-10 23:12:59 +05:30,payroll@company,school@upi,PowerCorp,999,TXN95199362,57925534,URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=57925534,phishing
+69,110,2025-07-09 12:00:00 +05:30,neha@okhdfc,movie@pay,RentCorp,3200,TXN94127561,45199034,Important: You received a refund of ₹3200. Click to accept: http://fake-refund.example/accept/45199034,phishing
+70,1,2025-09-20 19:17:46 +05:30,neha@okhdfc,foodmart@upi,PowerCorp,3200,TXN28728463,3.46E+11,Your payment of ₹3200 to foodmart@upi is successful. Txn ID: TXN28728463.,normal
+71,120,2025-02-21 00:50:48 +05:30,rahul@oksbi,rent@okhdfc,GroceryHub,3200,TXN58970845,73579845,ALERT: URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=73579845,phishing
+72,112,2025-04-24 22:23:09 +05:30,amit@okaxis,rent@okhdfc,FoodMart,999,TXN17532195,45667981,ALERT: Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/45667981,phishing
+73,65,2025-05-08 03:08:52 +05:30,rahul@oksbi,electricity@upi,RentCorp,2750.5,TXN16749089,3.00E+11,₹2750.5 has been credited to your account from rahul@oksbi. Txn ID: TXN16749089.,normal
+74,45,2025-04-12 10:42:07 +05:30,payroll@company,subscription@upi,EduFees,250,TXN25480907,1.34E+11,₹250 has been credited to your account from payroll@company. Txn ID: TXN25480907.,normal
+75,87,2025-06-24 23:05:56 +05:30,payroll@company,subscription@upi,CinemaPlus,50,TXN61053474,67456222,ALERT: Your UPI PIN expired. Update PIN now to avoid account suspension: http://update-pin.example/67456222,phishing
+76,29,2025-07-26 06:27:15 +05:30,savings@icici,foodmart@upi,FoodMart,5000,TXN77491435,6.26E+11,₹5000 has been credited to your account from savings@icici. Txn ID: TXN77491435.,normal
+77,41,2025-03-02 00:32:29 +05:30,salary@company,electricity@upi,EduFees,120,TXN64543049,7.18E+11,₹120 has been credited to your account from salary@company. Txn ID: TXN64543049.,normal
+78,113,2025-03-08 00:21:44 +05:30,amit@okaxis,shop@oksbi,RentCorp,499,TXN34166826,84975495,Important: Congratulations! You won ₹499 cashback. Claim here: http://claim-reward.example/claim/84975495,phishing
+79,26,2025-06-05 17:57:59 +05:30,neha@okhdfc,shop@oksbi,MegaStore,20,TXN74606833,6.34E+11,Your UPI transaction of ₹20 to shop@oksbi was successful. UPI Ref No: 634321479802.,normal
+80,24,2025-02-24 10:35:37 +05:30,booking@pay,movie@pay,QuickEats,20,TXN35529407,3.12E+11,You received ₹20 from booking@pay via UPI. Ref: 311521368324.,normal
+81,118,2025-08-24 18:15:21 +05:30,support@wallet,foodmart@upi,GroceryHub,20,TXN40885967,41741068,Notice: Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/41741068,phishing
+82,80,2025-06-26 05:12:44 +05:30,payroll@company,loan@bank,EduFees,999,TXN54398056,7.04E+11,Payment of ₹999 to loan@bank completed via UPI. Available balance: ₹17655.35.,normal
+83,40,2025-01-16 11:50:49 +05:30,rahul@oksbi,movie@pay,MegaStore,1500,TXN15614174,2.39E+11,Payment of ₹1500 to movie@pay completed via UPI. Available balance: ₹15482.09.,normal
+84,94,2025-04-08 05:35:52 +05:30,support@wallet,foodmart@upi,RentCorp,50,TXN91029073,45534211,Important: URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=45534211,phishing
+85,157,2025-05-01 11:58:06 +05:30,booking@pay,donation@charity,RentCorp,120,TXN63118906,18814974,Notice: Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/18814974,phishing
+86,156,2025-02-04 05:25:48 +05:30,rahul@oksbi,movie@pay,MegaStore,499,TXN58567046,60516600,Important: Your UPI PIN expired. Update PIN now to avoid account suspension: http://update-pin.example/60516600,phishing
+87,135,2025-08-19 13:22:06 +05:30,neha@okhdfc,school@upi,GroceryHub,5000,TXN78885632,49847854,URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=49847854,phishing
+88,48,2025-05-09 05:41:14 +05:30,payroll@company,loan@bank,CinemaPlus,20,TXN19391725,5.74E+11,Your payment of ₹20 to loan@bank is successful. Txn ID: TXN19391725.,normal
+89,153,2025-06-17 05:59:44 +05:30,friend@paytm,rent@okhdfc,EduFees,75.5,TXN76757928,10481029,Notice: Congratulations! You won ₹75.5 cashback. Claim here: http://claim-reward.example/claim/10481029,phishing
+90,62,2025-06-01 10:56:20 +05:30,rahul@oksbi,donation@charity,RentCorp,5000,TXN57212267,1.06E+11,You received ₹5000 from rahul@oksbi via UPI. Ref: 106343579654.,normal
+91,74,2025-06-30 12:56:15 +05:30,amit@okaxis,loan@bank,PowerCorp,499,TXN82232344,9.87E+11,You received ₹499 from amit@okaxis via UPI. Ref: 987408586371.,normal
+92,34,2025-05-24 12:14:31 +05:30,payroll@company,rent@okhdfc,MegaStore,120,TXN19233013,4.86E+11,Payment of ₹120 to rent@okhdfc completed via UPI. Available balance: ₹43975.59.,normal
+93,121,2025-05-23 02:02:21 +05:30,booking@pay,grocery@upi,CinemaPlus,250,TXN82398083,96385604,ALERT: You received a refund of ₹250. Click to accept: http://fake-refund.example/accept/96385604,phishing
+94,119,2025-09-22 10:01:45 +05:30,salary@company,donation@charity,PowerCorp,3200,TXN98473848,93183966,Important: Congratulations! You won ₹3200 cashback. Claim here: http://claim-reward.example/claim/93183966,phishing
+95,126,2025-04-29 04:53:00 +05:30,friend@paytm,subscription@upi,QuickEats,5000,TXN14994527,14784497,Important: Your UPI PIN expired. Update PIN now to avoid account suspension: http://update-pin.example/14784497,phishing
+96,63,2025-01-12 06:31:51 +05:30,payroll@company,donation@charity,CinemaPlus,1500,TXN46632757,3.43E+11,You received ₹1500 from payroll@company via UPI. Ref: 342615098233.,normal
+97,159,2025-03-01 08:50:58 +05:30,neha@okhdfc,grocery@upi,PowerCorp,120,TXN90852623,28982583,Notice: URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=28982583,phishing
+98,149,2025-03-03 03:09:59 +05:30,savings@icici,donation@charity,QuickEats,199.99,TXN30881581,15962850,Important: You received a refund of ₹199.99. Click to accept: http://fake-refund.example/accept/15962850,phishing
+99,154,2025-06-19 09:51:40 +05:30,payroll@company,shop@oksbi,EduFees,499,TXN15677713,53410125,URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=53410125,phishing
+100,54,2025-09-02 13:50:19 +05:30,rahul@oksbi,shop@oksbi,GroceryHub,20,TXN71124923,1.81E+11,Your payment of ₹20 to shop@oksbi is successful. Txn ID: TXN71124923.,normal
+101,6,2025-03-30 12:09:57 +05:30,friend@paytm,donation@charity,EduFees,1500,TXN19335534,3.13E+11,Payment of ₹1500 to donation@charity completed via UPI. Available balance: ₹2386.64.,normal
+102,150,2025-08-24 18:21:30 +05:30,neha@okhdfc,rent@okhdfc,GroceryHub,3200,TXN75184410,56669947,Your UPI PIN expired. Update PIN now to avoid account suspension: http://update-pin.example/56669947,phishing
+103,125,2025-09-09 12:33:27 +05:30,support@wallet,loan@bank,EduFees,20,TXN39711402,77394589,URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=77394589,phishing
+104,50,2025-04-27 21:03:22 +05:30,salary@company,subscription@upi,RentCorp,75.5,TXN33357554,9.23E+11,You received ₹75.5 from salary@company via UPI. Ref: 923247811948.,normal
+105,36,2025-04-20 10:09:31 +05:30,neha@okhdfc,grocery@upi,PowerCorp,199.99,TXN84252420,9.17E+11,Your payment of ₹199.99 to grocery@upi is successful. Txn ID: TXN84252420.,normal
+106,81,2025-02-16 10:19:51 +05:30,friend@paytm,shop@oksbi,QuickEats,199.99,TXN52352128,31355129,Notice: You received a refund of ₹199.99. Click to accept: http://fake-refund.example/accept/31355129,phishing
+107,78,2025-09-08 20:15:04 +05:30,salary@company,subscription@upi,GroceryHub,50,TXN42255732,9.36E+11,You received ₹50 from salary@company via UPI. Ref: 935608119076.,normal
+108,35,2025-09-17 08:56:10 +05:30,venkat@oksbi,loan@bank,PowerCorp,75.5,TXN97775215,9.89E+11,Your payment of ₹75.5 to loan@bank is successful. Txn ID: TXN97775215.,normal
+109,47,2025-10-03 06:21:27 +05:30,payroll@company,electricity@upi,RentCorp,2750.5,TXN35511941,7.35E+11,You received ₹2750.5 from payroll@company via UPI. Ref: 735223535913.,normal
+110,8,2025-04-06 01:48:11 +05:30,salary@company,rent@okhdfc,QuickEats,250,TXN32969840,7.98E+11,₹250 has been credited to your account from salary@company. Txn ID: TXN32969840.,normal
+111,44,2025-01-27 23:02:53 +05:30,salary@company,shop@oksbi,FoodMart,199.99,TXN63481198,3.13E+11,Payment of ₹199.99 to shop@oksbi completed via UPI. Available balance: ₹16480.27.,normal
+112,71,2025-08-22 04:14:30 +05:30,salary@company,electricity@upi,CinemaPlus,5000,TXN50477742,8.65E+11,Your UPI transaction of ₹5000 to electricity@upi was successful. UPI Ref No: 864941841452.,normal
+113,123,2025-01-06 09:43:52 +05:30,booking@pay,loan@bank,EduFees,120,TXN62958901,96797124,Important: Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/96797124,phishing
+114,111,2025-06-18 12:54:26 +05:30,neha@okhdfc,shop@oksbi,PowerCorp,2750.5,TXN22130508,35339201,Important: URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=35339201,phishing
+115,92,2025-08-10 01:23:39 +05:30,neha@okhdfc,foodmart@upi,MegaStore,75.5,TXN89865458,43841176,Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/43841176,phishing
+116,84,2025-02-09 20:11:10 +05:30,rahul@oksbi,foodmart@upi,PowerCorp,199.99,TXN75884623,80062203,ALERT: URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=80062203,phishing
+117,145,2025-08-11 22:59:59 +05:30,neha@okhdfc,movie@pay,EduFees,120,TXN47388792,93801205,Congratulations! You won ₹120 cashback. Claim here: http://claim-reward.example/claim/93801205,phishing
+118,146,2025-03-12 01:35:58 +05:30,support@wallet,donation@charity,FoodMart,1500,TXN13886030,39503621,ALERT: Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/39503621,phishing
+119,90,2025-10-02 13:18:21 +05:30,support@wallet,school@upi,PowerCorp,999,TXN48668783,35354325,Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/35354325,phishing
+120,9,2025-01-13 11:11:45 +05:30,booking@pay,rent@okhdfc,CinemaPlus,999,TXN17507864,4.59E+11,Payment of ₹999 to rent@okhdfc completed via UPI. Available balance: ₹11529.5.,normal
+121,114,2025-06-29 02:13:43 +05:30,booking@pay,donation@charity,CinemaPlus,2750.5,TXN41163805,25712346,Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/25712346,phishing
+122,14,2025-06-18 20:18:21 +05:30,rahul@oksbi,electricity@upi,PowerCorp,1500,TXN55657579,8.08E+11,₹1500 has been credited to your account from rahul@oksbi. Txn ID: TXN55657579.,normal
+123,60,2025-01-25 22:39:22 +05:30,neha@okhdfc,grocery@upi,MegaStore,1500,TXN30509175,5.22E+11,You received ₹1500 from neha@okhdfc via UPI. Ref: 521900055512.,normal
+124,138,2025-01-26 12:12:10 +05:30,venkat@oksbi,electricity@upi,QuickEats,5000,TXN29909029,76710339,ALERT: Congratulations! You won ₹5000 cashback. Claim here: http://claim-reward.example/claim/76710339,phishing
+125,4,2025-05-28 13:10:44 +05:30,booking@pay,movie@pay,PowerCorp,5000,TXN55176955,3.37E+11,Your UPI transaction of ₹5000 to movie@pay was successful. UPI Ref No: 336890980656.,normal
+126,18,2025-03-24 06:06:08 +05:30,venkat@oksbi,loan@bank,MegaStore,75.5,TXN91415657,6.81E+11,Your payment of ₹75.5 to loan@bank is successful. Txn ID: TXN91415657.,normal
+127,39,2025-09-26 08:46:10 +05:30,venkat@oksbi,loan@bank,RentCorp,5000,TXN25015458,1.11E+11,₹5000 has been credited to your account from venkat@oksbi. Txn ID: TXN25015458.,normal
+128,73,2025-06-28 13:04:52 +05:30,venkat@oksbi,electricity@upi,RentCorp,499,TXN95306788,4.99E+11,₹499 has been credited to your account from venkat@oksbi. Txn ID: TXN95306788.,normal
+129,141,2025-04-09 23:44:42 +05:30,booking@pay,electricity@upi,EduFees,499,TXN99269266,44543032,Notice: Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/44543032,phishing
+130,134,2025-02-19 05:28:30 +05:30,support@wallet,movie@pay,FoodMart,120,TXN17032877,38851119,Important: Your UPI PIN expired. Update PIN now to avoid account suspension: http://update-pin.example/38851119,phishing
+131,64,2025-06-03 00:32:05 +05:30,booking@pay,grocery@upi,GroceryHub,250,TXN93517915,2.41E+11,Your payment of ₹250 to grocery@upi is successful. Txn ID: TXN93517915.,normal
+132,55,2025-02-11 09:27:56 +05:30,booking@pay,school@upi,RentCorp,120,TXN98054615,2.60E+11,You received ₹120 from booking@pay via UPI. Ref: 259961695156.,normal
+133,108,2025-02-08 17:22:49 +05:30,payroll@company,donation@charity,EduFees,75.5,TXN69096899,21110951,You received a refund of ₹75.5. Click to accept: http://fake-refund.example/accept/21110951,phishing
+134,51,2025-05-06 03:34:49 +05:30,rahul@oksbi,rent@okhdfc,PowerCorp,1500,TXN87844239,5.73E+11,You received ₹1500 from rahul@oksbi via UPI. Ref: 573349130305.,normal
+135,158,2025-05-16 16:24:48 +05:30,amit@okaxis,electricity@upi,QuickEats,250,TXN36025314,66062467,Notice: Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/66062467,phishing
+136,59,2025-05-11 10:19:33 +05:30,salary@company,rent@okhdfc,GroceryHub,999,TXN48349783,8.82E+11,Payment of ₹999 to rent@okhdfc completed via UPI. Available balance: ₹11801.23.,normal
+137,49,2025-04-25 19:42:22 +05:30,neha@okhdfc,rent@okhdfc,PowerCorp,250,TXN53779528,5.50E+11,Your payment of ₹250 to rent@okhdfc is successful. Txn ID: TXN53779528.,normal
+138,89,2025-03-02 18:59:23 +05:30,neha@okhdfc,grocery@upi,CinemaPlus,3200,TXN20075036,70633691,URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=70633691,phishing
+139,22,2025-03-15 22:44:56 +05:30,payroll@company,grocery@upi,GroceryHub,120,TXN73481353,9.60E+11,Your UPI transaction of ₹120 to grocery@upi was successful. UPI Ref No: 960037124392.,normal
+140,58,2025-04-18 16:43:44 +05:30,venkat@oksbi,grocery@upi,GroceryHub,1500,TXN43183955,3.85E+11,Your payment of ₹1500 to grocery@upi is successful. Txn ID: TXN43183955.,normal
+141,155,2025-06-12 05:11:23 +05:30,savings@icici,donation@charity,RentCorp,50,TXN95918360,54484436,Important: Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/54484436,phishing
+142,130,2025-09-15 09:27:08 +05:30,friend@paytm,shop@oksbi,QuickEats,499,TXN22304198,60175608,Important: Congratulations! You won ₹499 cashback. Claim here: http://claim-reward.example/claim/60175608,phishing
+143,38,2025-04-12 17:36:00 +05:30,booking@pay,rent@okhdfc,FoodMart,3200,TXN27558317,4.65E+11,₹3200 has been credited to your account from booking@pay. Txn ID: TXN27558317.,normal
+144,151,2025-04-21 00:02:54 +05:30,salary@company,loan@bank,QuickEats,199.99,TXN24883373,57392890,You received a refund of ₹199.99. Click to accept: http://fake-refund.example/accept/57392890,phishing
+145,2,2025-08-22 19:13:16 +05:30,support@wallet,subscription@upi,FoodMart,50,TXN39345092,1.99E+11,Your UPI transaction of ₹50 to subscription@upi was successful. UPI Ref No: 198912225902.,normal
+146,53,2025-03-19 08:01:31 +05:30,support@wallet,movie@pay,QuickEats,3200,TXN51663795,3.61E+11,₹3200 has been credited to your account from support@wallet. Txn ID: TXN51663795.,normal
+147,131,2025-01-27 15:29:34 +05:30,savings@icici,shop@oksbi,MegaStore,20,TXN37542226,72185533,Notice: You received a refund of ₹20. Click to accept: http://fake-refund.example/accept/72185533,phishing
+148,104,2025-06-11 03:32:37 +05:30,salary@company,donation@charity,MegaStore,499,TXN47077298,17672541,ALERT: Alert: Unauthorized transaction detected. Confirm immediately: http://secure-upi.example/secure/17672541,phishing
+149,100,2025-04-22 20:37:34 +05:30,venkat@oksbi,foodmart@upi,CinemaPlus,3200,TXN27584297,70244241,Your UPI PIN expired. Update PIN now to avoid account suspension: http://update-pin.example/70244241,phishing
+150,117,2025-01-09 12:29:30 +05:30,support@wallet,movie@pay,PowerCorp,499,TXN49625201,87306272,ALERT: Your UPI PIN expired. Update PIN now to avoid account suspension: http://update-pin.example/87306272,phishing
+151,88,2025-08-31 22:13:21 +05:30,booking@pay,rent@okhdfc,FoodMart,2750.5,TXN37888820,21055284,ALERT: Congratulations! You won ₹2750.5 cashback. Claim here: http://claim-reward.example/claim/21055284,phishing
+152,75,2025-06-25 01:46:45 +05:30,support@wallet,rent@okhdfc,EduFees,5000,TXN21631697,3.70E+11,₹5000 has been credited to your account from support@wallet. Txn ID: TXN21631697.,normal
+153,122,2025-07-01 21:09:53 +05:30,friend@paytm,school@upi,PowerCorp,75.5,TXN25457816,98192306,Notice: URGENT: Your UPI account will be blocked in 24 hours. Verify now: http://verify-upi.example/confirm?ref=98192306,phishing
+154,160,2025-09-04 17:24:34 +05:30,venkat@oksbi,school@upi,GroceryHub,3200,TXN96300902,72226365,ALERT: You received a refund of ₹3200. Click to accept: http://fake-refund.example/accept/72226365,phishing
+155,21,2025-09-17 19:19:29 +05:30,neha@okhdfc,foodmart@upi,CinemaPlus,20,TXN79008866,1.79E+11,You received ₹20 from neha@okhdfc via UPI. Ref: 178728590908.,normal
+156,72,2025-05-13 12:30:18 +05:30,rahul@oksbi,movie@pay,RentCorp,2750.5,TXN19255216,5.07E+11,Your UPI transaction of ₹2750.5 to movie@pay was successful. UPI Ref No: 506568138339.,normal
+157,107,2025-03-01 01:43:27 +05:30,savings@icici,school@upi,RentCorp,20,TXN97512508,97043391,Important: Your UPI PIN expired. Update PIN now to avoid account suspension: http://update-pin.example/97043391,phishing
+158,15,2025-03-19 05:59:09 +05:30,rahul@oksbi,rent@okhdfc,MegaStore,999,TXN95758349,4.29E+11,₹999 has been credited to your account from rahul@oksbi. Txn ID: TXN95758349.,normal
+159,93,2025-07-29 16:59:34 +05:30,venkat@oksbi,rent@okhdfc,RentCorp,50,TXN77172238,40040150,Your UPI PIN expired. Update PIN now to avoid account suspension: http://update-pin.example/40040150,phishing
+160,103,2025-06-27 09:33:30 +05:30,friend@paytm,subscription@upi,GroceryHub,1500,TXN42713008,61960619,Notice: You received a refund of ₹1500. Click to accept: http://fake-refund.example/accept/61960619,phishing
